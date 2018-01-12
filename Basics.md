@@ -1,0 +1,31 @@
+# The Basics
+Assuming that you already installed the plugin and didn't have any errors, continue reading this page; else check the [Instalation](https://github.com/pixar02/InfoboardReloaded/wiki/Installation) page. 
+
+## Default files
+By default the plugin gives you a few files. One of them is the board.yml file. You can change the scoreboards in there in a way you like or create them.
+Default board.yml [File](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/board.yml).
+
+There is also the config.yml here you can change a debug mode, update msg, custom varaibles,... Default config.yml [File](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/config.yml). 
+
+Some other files are messages.yml and the varaibles.yml file. In the messages.yml you can change the messages that appear (if there are any). Default messages.yml [File](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/messages.yml)
+
+ varaibles.yml is just a INFO file about all the PLACEHOLDERAPI placeholder plugins. if you plugin is not in there there is a chance it's not supported. More over placeholder on [PlaceholderAPI](https://github.com/pixar02/InfoboardReloaded/wiki/PlaceholderAPI) page.
+
+
+## Features
+If you want a fancy scoreboard, you can Enable Scrolling text and changeable text in the config file. These are disabled by default.
+
+### Scrolling text
+if you want scrolling text in your scoreboard, follow these steps:
+1. Enable it in the config.yml .
+2. The line that you want to have scrolling on add `<scroll>` in it.
+   Ex: `'Hello World!'` => `'<scroll> Hello World!'`
+3. Reload the PLUGIN, if you reload the server you may lose the changes you made in the config.
+
+### Changeable text
+Everyone want more text on 1 line then just a few words. So if you want to have "multiple" lines on the same line you could use this feature. Follow these steps to use it correctly:
+1. Enable it in the config.yml .
+2. Create you Changeable in the config.yml (by default there is one "healthloc")
+3. Make your lines as you want it. (order TOP -> BOTTOM)
+4. Then change how fast it should cycle though the lines. (in seconds)
+5. Reload the PLUGIN,  if you reload the server you may lose the changes you made in the config.
