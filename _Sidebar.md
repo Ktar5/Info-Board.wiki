@@ -8,7 +8,7 @@
 * [Command Usage](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage)
 * [Permissions](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions)
 * [Configurations](https://github.com/pixar02/InfoboardReloaded/wiki/Configurations)
-* [FAQ](https://github.com/pixar02/InfoboardReloaded/wiki/FAQ)
+* [FAQ](https://github.com/Ktar5/Info-board/wiki/FAQ)
 ### Others
 * [Locale and Translations](https://github.com/pixar02/InfoboardReloaded/wiki/Locale-and-Translations)
 * [PlaceholderAPI](https://github.com/pixar02/InfoboardReloaded/wiki/PlaceholderAPI)
