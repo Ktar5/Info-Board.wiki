@@ -1,25 +1,31 @@
 InfoBoardReloaded hooks in to PlaceHolderAPI to get all there placeholders... there are a lot of them.
 
 ## Valid Placeholders
-I'm not going to give you a list of them because there are a lot so instead here are the links to them.
+We are not going to give you a list of them because there are a lot so instead here are the links to them.
 Link 2 and 3 are plugin based the first one it random stuff.
 [link-1](https://www.spigotmc.org/wiki/placeholderapi-placeholders/), [link-2](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-1/), [link-3](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/)
 
+## Placeholders explained
+
+
+
+
 ## Not Supported?
-Lucky you; send me a message, post an issue or post something on spigot. I will make your expansion for your given plugin... On the condition that:
+Lucky you; send me a message, post an issue or post something on spigot. I (pixar02) will make your expansion for your given plugin... 
+On the condition that:
 1. It doesn't **already exist**
 2. You don't ask me to **add a placeholder** to an expansion that **isn't mine**.
 3. The plugin has **straight code** (Doesn't have to be an API just simple to get.)
 4. **I won't buy premium plugins to create placeholders...**
 
 ## Custom Expansions
-Here I will give a list of plugin expansions I created already for you guys!
+Here I (pixar02) will give a list of plugin expansions I created already for you guys!
 * [GriefPrevention-Expansion](https://www.spigotmc.org/resources/griefprevention-expansion.44640/)
 * [PowerRanks-Expansion](https://www.spigotmc.org/resources/powerranks-expansion.46371/)
 * [McCombatLevel-Expansion](https://www.spigotmc.org/resources/mccombatlevel-expansion.47040/)
 
 ## Requested Expansions
-Here is a list of all the expansions I have been asked to do (so far).
+Here is a list of all the expansions I (pixar02) have been asked to do (so far).
 * [SkyWars](https://dev.bukkit.org/projects/skywars)
 * More soon
 
