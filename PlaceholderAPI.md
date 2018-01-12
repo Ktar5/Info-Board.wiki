@@ -12,7 +12,7 @@ Lucky you; send me a message, post an issue or post something on spigot. I will 
 3. The plugin has **straight code** (Doesn't have to be an API just simple to get.)
 4. **I won't buy premium plugins to create placeholders...**
 
-## My Expansions
+## Custom Expansions
 Here I will give a list of plugin expansions I created already for you guys!
 * [GriefPrevention-Expansion](https://www.spigotmc.org/resources/griefprevention-expansion.44640/)
 * [PowerRanks-Expansion](https://www.spigotmc.org/resources/powerranks-expansion.46371/)
