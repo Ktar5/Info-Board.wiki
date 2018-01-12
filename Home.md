@@ -5,7 +5,7 @@ download link: [link]()
 ### How to start?
 If you have never used a plugin before I suggest you start at the beginning of **Setup** section and work your way down.
 
-The basics can be found in the [basics](https://github.com/pixar02/InfoboardReloaded/wiki/Basics) section. Full command usage is detailed under [Command Usage](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage).
+The basics can be found in the [basics](https://github.com/Ktar5/Info-board/wiki/Basics) section. Full command usage is detailed under [Command Usage](https://github.com/Ktar5/Info-board/wiki/Command-Usage).
 
 ### Still have questions?
 If you have any further questions that haven't been answered within this wiki, you can contact us in a number of ways.
