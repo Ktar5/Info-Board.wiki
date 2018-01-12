@@ -11,4 +11,4 @@
 ### Others
 * [Locale and Translations](https://github.com/Ktar5/Info-board/wiki/Locale-and-Translations)
 * [PlaceholderAPI](https://github.com/Ktar5/Info-board/wiki/PlaceholderAPI)
-* [Older versions](https://github.com/Ktar5/Info-Board/wiki/Old-Version)
+* [Older Versions](https://github.com/Ktar5/Info-Board/wiki/Old-Version)
