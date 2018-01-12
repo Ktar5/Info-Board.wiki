@@ -1,15 +1,15 @@
 # The Basics
-Assuming that you already installed the plugin and didn't have any errors, continue reading this page; else check the [Instalation](https://github.com/pixar02/InfoboardReloaded/wiki/Installation) page. 
+Assuming that you already installed the plugin and didn't have any errors, continue reading this page; else check the [Instalation](https://github.com/Ktar5/Info-board/wiki/Installation) page. 
 
 ## Default files
 By default the plugin gives you a few files. One of them is the board.yml file. You can change the scoreboards in there in a way you like or create them.
-Default board.yml [File](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/board.yml).
+Default board.yml [File](Soon).
 
-There is also the config.yml here you can change a debug mode, update msg, custom varaibles,... Default config.yml [File](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/config.yml). 
+There is also the config.yml here you can change a debug mode, update msg, custom varaibles,... Default config.yml [File](Soon). 
 
-Some other files are messages.yml and the varaibles.yml file. In the messages.yml you can change the messages that appear (if there are any). Default messages.yml [File](https://github.com/pixar02/InfoboardReloaded/blob/master/InfoboardReload/messages.yml)
+Some other files are messages.yml and the varaibles.yml file. In the messages.yml you can change the messages that appear (if there are any). Default messages.yml [File](Soon)
 
- varaibles.yml is just a INFO file about all the PLACEHOLDERAPI placeholder plugins. if you plugin is not in there there is a chance it's not supported. More over placeholder on [PlaceholderAPI](https://github.com/pixar02/InfoboardReloaded/wiki/PlaceholderAPI) page.
+ varaibles.yml is just a INFO file about all the PLACEHOLDERAPI placeholder plugins. if you plugin is not in there there is a chance it's not supported. More over placeholder on [PlaceholderAPI](https://github.com/Ktar5/Info-board/wiki/PlaceholderAPI) page.
 
 
 ## Features
