@@ -1,6 +1,6 @@
 ![icon](http://i.imgur.com/mG0b6e9.png)
 ## InfoBoardReloaded
-* [Home](https://github.com/pixar02/InfoboardReloaded/wiki)
+* [Home](https://github.com/Ktar5/Info-board/wiki)
 ### Setup
 * [Installation](https://github.com/Ktar5/Info-board/wiki/Installation)
 * [Basics](https://github.com/Ktar5/Info-board/wiki/Basics)
