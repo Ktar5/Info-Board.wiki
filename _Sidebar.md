@@ -1,14 +1,13 @@
 ![icon](http://i.imgur.com/mG0b6e9.png)
 ## InfoBoardReloaded
 * [Home](https://github.com/pixar02/InfoboardReloaded/wiki)
-* [Why InfoBoardReloaded?](https://github.com/pixar02/InfoboardReloaded/wiki/Why-InfoBoardReloaded%3F)
 ### Setup
-* [Installation](https://github.com/pixar02/InfoboardReloaded/wiki/Installation)
-* [Basics](https://github.com/pixar02/InfoboardReloaded/wiki/Basics)
-* [Command Usage](https://github.com/pixar02/InfoboardReloaded/wiki/Command-Usage)
-* [Permissions](https://github.com/pixar02/InfoboardReloaded/wiki/Permissions)
-* [Configurations](https://github.com/pixar02/InfoboardReloaded/wiki/Configurations)
+* [Installation](https://github.com/Ktar5/Info-board/wiki/Installation)
+* [Basics](https://github.com/Ktar5/Info-board/wiki/Basics)
+* [Command Usage](https://github.com/Ktar5/Info-board/wiki/Command-Usage)
+* [Permissions](https://github.com/Ktar5/Info-board/wiki/Permissions)
+* [Configurations](https://github.com/Ktar5/Info-board/wiki/Configurations)
 * [FAQ](https://github.com/Ktar5/Info-board/wiki/FAQ)
 ### Others
-* [Locale and Translations](https://github.com/pixar02/InfoboardReloaded/wiki/Locale-and-Translations)
+* [Locale and Translations](https://github.com/Ktar5/Info-board/wiki/Locale-and-Translations)
 * [PlaceholderAPI](https://github.com/Ktar5/Info-board/wiki/PlaceholderAPI)
