@@ -6,7 +6,7 @@ Link 2 and 3 are plugin based the first one it random stuff.
 [link-1](https://www.spigotmc.org/wiki/placeholderapi-placeholders/), [link-2](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-1/), [link-3](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/)
 
 ## Placeholders explained
-
+Placeholders are easy to use you just need to know which expansion to download. Let's take an example from the default board.yml file. On one of the lines you can see `'&e%player_health%&a/&c%player_max_health%'`. As you can see a placeholder is defined by the percentage symbols (%...%). So in this example there are two placeholders. The first one get's the players health the other one get the players max health. Pretty simple, but now what expansion do you need? Most of the time the name of the expansion is the first word between the percentage symbols, In this case the expansion is Player. It could be that it's not the same. if it doesn't you can check the list linked above to see what the correct one is.
 
 
 
