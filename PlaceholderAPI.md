@@ -27,6 +27,7 @@ Here I (pixar02) will give a list of plugin expansions I created already for you
 ## Requested Expansions
 Here is a list of all the expansions I (pixar02) have been asked to do (so far).
 * [SkyWars](https://dev.bukkit.org/projects/skywars)
+* Timer expansion
 * More soon
 
 ## Installing custom expansion?
