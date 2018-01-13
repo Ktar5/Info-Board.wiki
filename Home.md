@@ -10,7 +10,7 @@ The basics can be found in the [basics](https://github.com/Ktar5/Info-board/wiki
 
 ### Still have questions?
 If you have any further questions that haven't been answered within this wiki, you can contact us in a number of ways.
-* pixar02 on [SpigotMC](https://www.spigotmc.org/members/pixar02.143087/) forums
+* pixar02 on [SpigotMC](https://www.spigotmc.org/members/pixar02.143087/)
 * pixar007 on [Bukkit.org](https://dev.bukkit.org/members/pixar007)
 * ktar5 on [Bukkit.org](https://dev.bukkit.org/members/ktar5)
 * ktar5 on [SpigotMC](https://www.spigotmc.org/members/ktar5.21451/)
