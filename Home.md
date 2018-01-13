@@ -1,7 +1,7 @@
 # InfoBoardReloaded Wiki
 Welcome to the InfoBoardReloaded wiki. Here you will find a complete set of documentation for the plugin, outlining how to install, setup, configure and effectively use InfoBoardReloaded.
-* Bukkit download [link](bit.ly/InfoBoardReborn_bukkit).
-* Spigot download [link](bit.ly/InfoBoardReborn_spigot).
+* Bukkit download [link](https://bit.ly/InfoBoardReborn_bukkit).
+* Spigot download [link](https://bit.ly/InfoBoardReborn_spigot).
 
 ### How to start?
 If you have never used a plugin before I suggest you start at the beginning of **Setup** section and work your way down.
