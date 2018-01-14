@@ -1,5 +1,5 @@
 ![icon](http://i.imgur.com/mG0b6e9.png)
-## InfoBoardReloaded
+## InfoBoard Reborn
 * [Home](https://github.com/Ktar5/Info-board/wiki)
 ### Setup
 * [Installation](https://github.com/Ktar5/Info-board/wiki/Installation)
