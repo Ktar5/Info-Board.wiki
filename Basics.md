@@ -3,11 +3,11 @@ Assuming that you already installed the plugin and didn't have any errors, conti
 
 ## Default files
 By default the plugin gives you a few files. One of them is the board.yml file. You can change the scoreboards in there in a way you like or create them.
-Default board.yml [File](Soon).
+Default board.yml [File](https://github.com/Ktar5/Info-Board/blob/master/src/main/resources/board.yml).
 
-There is also the config.yml here you can change a debug mode, update msg, custom varaibles,... Default config.yml [File](Soon). 
+There is also the config.yml here you can change a debug mode, update msg, custom varaibles,... Default config.yml [File](https://github.com/Ktar5/Info-Board/blob/master/src/main/resources/config.yml). 
 
-Some other files are messages.yml and the varaibles.yml file. In the messages.yml you can change the messages that appear (if there are any). Default messages.yml [File](Soon)
+Some other files are messages.yml and the varaibles.yml file. In the messages.yml you can change the messages that appear (if there are any). Default messages.yml [File](https://github.com/Ktar5/Info-Board/blob/master/src/main/resources/messages.yml)
 
  varaibles.yml is just a INFO file about all the PLACEHOLDERAPI placeholder plugins. if you plugin is not in there there is a chance it's not supported. More over placeholder on [PlaceholderAPI](https://github.com/Ktar5/Info-board/wiki/PlaceholderAPI) page.
 
