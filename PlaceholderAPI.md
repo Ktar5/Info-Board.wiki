@@ -1,4 +1,4 @@
-InfoBoardReloaded hooks in to PlaceHolderAPI to get all there placeholders... there are a lot of them.
+InfoBoard Reborn hooks in to PlaceHolderAPI to get all there placeholders... there are a lot of them.
 
 ## Valid Placeholders
 We are not going to give you a list of them because there are a lot so instead here are the links to them.
