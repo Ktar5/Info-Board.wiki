@@ -12,7 +12,7 @@ You can find it here: [Comming soon]() .
 6. You can edit the files while your server is running. (I don't recommend it) `plugins/InfoBoardReborn/.`
 
 ### Requirements
-InfoBoardReloaded has a few requirements:
+InfoBoard Reborn has a few requirements:
   * Vault
   * WorldGuard
   * PlaceHolerAPI
