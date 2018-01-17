@@ -14,6 +14,7 @@
 ## Command Details
 ### `/ibr`
 **Permission**: n/a
+
 **Info**: Shows all the possible command with explanation.
 
 ### `/ibr set <page>`
@@ -21,18 +22,23 @@
 
 ### `/ibr show`
 **Permission**: ibr.toggle
+
 **Info**: Shows the scoreboard if it isn't shown.
 
 ### `/ibr set`
 **Permission**: ibr.toggle
+
 **Info**: Hides the scoreboard if it isn't hidden.
 
 ### `/ibr toggle`
 **Permission**: ibr.toggle
+
 **Info**: Toggles the visibility of the scoreboard.
 
 ### `/ibr reload [file]`
 **Permission**: ibr.reload
+
 **Arguments**: 
 * `[file]` can be: board, config, messages or all. When left empty it will reload all the files.
+
 **Info**: Reloads the plugin or the given file
