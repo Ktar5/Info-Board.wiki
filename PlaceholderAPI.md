@@ -28,6 +28,7 @@ Here I (pixar02) will give a list of plugin expansions I created already for you
 Here is a list of all the expansions I (pixar02) have been asked to do (so far).
 * [SkyWars](https://dev.bukkit.org/projects/skywars)
 * Timer expansion
+* [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
 * More soon
 
 ## Installing custom expansion?
