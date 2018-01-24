@@ -8,6 +8,8 @@ Link 2 and 3 are plugin based the first one it random stuff.
 ## Placeholders explained
 Placeholders are easy to use you just need to know which expansion to download. Let's take an example from the default board.yml file. On one of the lines you can see `'&e%player_health%&a/&c%player_max_health%'`. As you can see a placeholder is defined by the percentage symbols (%...%). So in this example there are two placeholders. The first one get's the players health the other one get the players max health. Pretty simple, but now what expansion do you need? Most of the time the name of the expansion is the first word between the percentage symbols, In this case the expansion is Player. It could be that it's not the same. if it doesn't you can check the list linked above to see what the correct one is.
 
+## Old placeholders
+The old placeholders with '<' and '>' are no longer in use. they have been replaced by '%'. Also the old placeholders like <player> don't work (in version 2.0.0 or above). For more info on **valid placeholders** look on the top of the page.
 
 
 ## Not Supported?
