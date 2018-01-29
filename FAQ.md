@@ -8,6 +8,9 @@ Make sure all the dependencies are installed:
 * [WorldGuard](https://dev.bukkit.org/projects/worldguard) 
 * Any Economy plugin (EssentialsX, CraftConomy, iConomy, ...)
 
+### My placeholder's don't work..
+Make sure you download the corect expansion for you placeholder.
+
 ### My placeholder isn't being replaced...
 Make sure it is a valid placeholder, check PlaceHolderAPI's list for all valid placehodlers:
 * page 1: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
