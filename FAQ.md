@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-These are some of the questions I get asked quite frequently. I'd appreciate it if you check to see if your question has already been answered here before asking me directly.
+These are some of the questions we get asked quite frequently. We would appreciate it, if you check to see if your question has already been answered here, before asking us directly.
 
 ### The plugin doesn't load..
 Make sure all the dependencies are installed:
