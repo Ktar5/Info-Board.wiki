@@ -11,6 +11,6 @@ Edit the file to your liking. Placeholders in this file don't work!
  * [keys](https://github.com/Ktar5/Info-board/blob/master/locales/keys.yml)
 
 ## Contributing Translations
-I (and everyone else) would be grateful if those who do make translations submit the changes back to the project so others can benefit.
+We (and everyone else) would be gratefull, if you make a translation an share it with us.
 
-The "en_US" translation above should be used as a baseline. Only the values should be changed. The keys should remain the same. If you deleted a key By accident use `keys.yml` to find all of them.
+The "en_US" translation above should be used as a baseline. Only the values should be changed. The keys should remain the same. If you deleted a key by accident use `keys.yml` to find all of them.
