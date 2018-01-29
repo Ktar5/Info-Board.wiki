@@ -11,7 +11,7 @@ You can find it here:
    * any **economy** plugin
 4. Navigate to your plugins directory. This is usually either /server/plugins/ . Then place the dependency jars in this directory.
 5. Fully stop & start your server, and allow the default configuration to be generated.
-6. You can edit the files while your server is running. (I don't recommend it) `plugins/InfoBoardReborn/`.
+6. You can edit the files while your server is running. (We don't recommend it) `plugins/InfoBoardReborn/`.
 
 ### Requirements
 InfoBoard Reborn has a few requirements:
