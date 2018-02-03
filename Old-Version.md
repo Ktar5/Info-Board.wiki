@@ -12,7 +12,7 @@ To be onest newer versions are most of the time better. But that doesn't mean yo
 
 ## How to update?
 Well it is pretty easy, But before you do anything. Make a BACKUP of the files you already have. Then follow these steps.
-1. Download the newest version on [Bukkit.org](https://dev.bukkit.org/projects/ib-reborn) or [SpigotMC](https://www.spigotmc.org/resources/infoboardreborn.44270/). More info on normal [installation](https://github.com/Ktar5/Info-board/wiki/Installation). 
+1. Download the newest version on [Bukkit.org](https://bitly/InfoBoardReborn_bukkit) or [SpigotMC](https://bitly/InfoBoardReborn_spigot). And download the dependencies ([Worldguard]()https://dev.bukkit.org/projects/worldguard, [Vault](https://dev.bukkit.org/projects/vault), [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and any economy plugin).More info on normal [installation](https://github.com/Ktar5/Info-board/wiki/Installation). 
 2. Remove all the previous files in your server
 3. Put the new jar in and start the server. (you can see it generated new files)
 4. To Have all your old scoreboards back open the OLD board.yml file and the NEW one. You can see some boards are already generated in the board.yml file (you can do with them what ever you want). Most of the time the only thing that change is "<"and ">" to "%". For an explenation on to know what expansion(s) you need, go to [PlaceholderAPI](https://github.com/Ktar5/Info-Board/wiki/PlaceholderAPI#placeholders-explained).
