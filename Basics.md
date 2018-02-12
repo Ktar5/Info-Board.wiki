@@ -29,3 +29,13 @@ Everyone want more text on 1 line then just a few words. So if you want to have 
 3. Make your lines as you want it. (order TOP -> BOTTOM)
 4. Then change how fast it should cycle though the lines. (in seconds)
 5. Reload the PLUGIN,  if you reload the server you may lose the changes you made in the config.
+
+### Conditions
+if you want to check if something is true/false or equals a value, use these steps:
+1. Enable Conditions in the config.yml
+2. The line you want to have the condition shown do `<condition_<variable>>`
+3. To create your own check, name it someething.
+4. Under Check placeh the placeholder you want to check
+5. Under Awnsers place all the possible awnsers you want to awnser and what it should become
+6. Change the interval to adjust the speed of the check (in seconds)
+7. Reload the PlUGIN, if you reload the server you may lose the changes you made in the config.
