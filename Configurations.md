@@ -7,10 +7,10 @@ Here you can find all about the configuration files. Here is an overview of the 
 * [Messages.yml]()
 * [Variables.yml]()
 
-## Config.yml
+### Config.yml
 In this file you can configure the most important part of the plugin, like:
 * [Updater]() [Enabled/Disabled]
-* [Updater]() [Enabled/Disabled]
+* [Debug]() [Enabled/Disabled]
 * [give-onjoin]() [Enabled/Disabled]
 * [Custom variables]() [List of custom varaibles with the values]
 * [Worldguard]() [List of disabled regions]
@@ -19,16 +19,26 @@ In this file you can configure the most important part of the plugin, like:
 * [Changeable text]() [All Changeable configurations]
 * [Conditions]() [All conditions configurations]
 
-## Board.yml
+### Board.yml
 This file is the second most important part of the plugin, This is what you can do in it:
 * [InfoBoard]() []
 
-## Messages.yml
+### Messages.yml
 This file is handy if your server isn't English. You can change:
 * [General]() [All general messages]
-* [Hide Command]() []
-* [Show Command]() []
-* [Set Command]() []
-* [Reload Command]() []
-* [Create Command]() []
-* [Add Command]() []
+* [Hide Command]() [All messages regarding the HIDE command]
+* [Show Command]() [All messages regarding the SHOW command]
+* [Set Command]() [All messages regarding the SET command]
+* [Reload Command]() [All messages regarding the RELOAD command]
+* [Create Command]() [All messages regarding the CREATE command]
+* [Add Command]() [All messages regarding the add command]
+
+### Variables.yml
+This file is one of the most useless files there is but we still give it to you. This file is just for information. There is nothing in that file that effects the plugin.
+
+## Config.yml
+### Updater
+### Debug
+### Give-onjoin
+### Custom Variables
+### WorldGuard
