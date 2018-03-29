@@ -10,8 +10,10 @@ Make sure all the dependencies are installed:
 
 ### My placeholder's don't work..
 Make sure you download the corect expansion for you placeholder.
-The newest version of PlaceholderAPI removed the auto download function for expansions. You will have to do it **manually **from now on. 
+The newest version of PlaceholderAPI removed the auto download function for expansions. You will have to do it **manually** from now on. 
+
 You can do that with this command: `/papi ecloud download <expansion name>`
+Or by downloading it directely form PlaceholderAPI's website and putting it in "plugins/PlaceholderAPI/expansions".
 
 ### My placeholder isn't being replaced...
 Make sure it is a valid placeholder, check PlaceHolderAPI's list for all valid placehodlers:
