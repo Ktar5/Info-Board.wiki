@@ -15,6 +15,22 @@ Some other files are messages.yml and the varaibles.yml file. In the messages.ym
 ## Features
 If you want a fancy scoreboard, you can Enable Scrolling text and changeable text in the config file. These are disabled by default.
 
+### Per world scoreboard
+A scoreboard per world? We got it, read this section for more info about it!
+To set up the scoreboard per world all you need to know is the world's name (this is **case-sensitive**).Then you create a board in the board.yml file, with instead of GLOBAL in the default config the world you want to show this board. Here is an example, I want to show the second board only in the nether (the nether isn't called the nether it's called world_nether): 
+
+![](https://i.imgur.com/R310mV9.png)
+
+The rows are still editable!
+
+### Per rank scoreboard
+A scoreboard per rank? We got it, read this section for more info about it!
+To set up a scoreboard per rank all you need to know is the rank's name (this is **case-sensitive**). Then you create a board in the board.yml file, but instead of DEFAULT in the default board file the rank you want to show the board to, goes there. Here is and example, I want to show the second scoreboard only to the people with the rank Admin: 
+
+![](https://i.imgur.com/2KEjHAc.png?1)
+
+The rows are still editable!
+
 ### Scrolling text
 if you want scrolling text in your scoreboard, follow these steps:
 1. Enable it in the config.yml .
