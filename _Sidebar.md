@@ -4,6 +4,7 @@
 ### Setup
 * [Installation](https://github.com/Ktar5/Info-board/wiki/Installation)
 * [Basics](https://github.com/Ktar5/Info-board/wiki/Basics)
+* [Advanced configuration](https://github.com/Ktar5/Info-board/wiki/Advanced-configuration)
 * [Command Usage](https://github.com/Ktar5/Info-board/wiki/Command-Usage)
 * [Permissions](https://github.com/Ktar5/Info-board/wiki/Permissions)
 * [Configurations](https://github.com/Ktar5/Info-board/wiki/Configurations)
