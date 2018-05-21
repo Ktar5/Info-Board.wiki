@@ -29,6 +29,7 @@ Here I (pixar02) will give a list of plugin expansions I created already for you
 * [GriefPrevention-Expansion](https://www.spigotmc.org/resources/griefprevention-expansion.44640/)
 * [PowerRanks-Expansion](https://www.spigotmc.org/resources/powerranks-expansion.46371/)
 * [McCombatLevel-Expansion](https://www.spigotmc.org/resources/mccombatlevel-expansion.47040/)
+* [Worldbirder-expansion](https://www.spigotmc.org/resources/worldborder-expansion.57000/)
 
 ## Requested Expansions
 Here is a list of all the expansions I (pixar02) have been asked to do (so far).
