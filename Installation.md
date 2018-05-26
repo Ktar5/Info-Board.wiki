@@ -15,8 +15,8 @@ You can find it here:
 
 ### Requirements
 InfoBoard Reborn has a few requirements:
-  * Java 8
-  * [Vault](https://www.spigotmc.org/resources/vault.41918/)
+  * Java 8 or above
+  * [Vault](https://dev.bukkit.org/projects/vault)
   * [WorldGuard](https://dev.bukkit.org/projects/worldguard)
   * [PlaceholerAPI](https://www.spigotmc.org/resources/placeholderapi.6245)
   * any **economy** plugin		
