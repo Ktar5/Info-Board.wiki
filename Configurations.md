@@ -38,7 +38,15 @@ This file is one of the most useless files there is but we still give it to you.
 
 ## Config.yml
 ### Updater
+Disable or enable the update checker. (Enabled by default)
 ### Debug
+Disable or enable the debug mode. (Disabled by default)
 ### Give-onjoin
+Disable or enable if the scoreboard should be given on join or shown by doing a command. (Enabled by default)
 ### Custom Variables
+A list of custom variables you can use in the board.yml
 ### WorldGuard
+### Update time 
+### Scrolling text
+### Changeable text
+### Conditions
