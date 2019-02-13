@@ -1,8 +1,9 @@
 InfoBoard Reborn hooks in to PlaceHolderAPI to get all there placeholders... there are a lot of them.
 
 ## Valid Placeholders
-We are not going to give you a list of them because there are a lot so instead here are the links to them.
-Link 2 and 3 are plugin based the first one it random stuff.
+PlaceholderAPI has made an alphabetical list off all the Expansions. [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). All the info about What placeholders and what command to execute are also listed on there.
+
+Here are the links to the list on Spigot:
 [link-1](https://www.spigotmc.org/wiki/placeholderapi-placeholders/), [link-2](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-1/), [link-3](https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/)
 
 ## Placeholders explained
