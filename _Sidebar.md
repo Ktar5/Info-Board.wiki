@@ -1,7 +1,6 @@
 ![icon](http://i.imgur.com/mG0b6e9.png)
 ## InfoBoard Reborn
 * [Home](https://github.com/Ktar5/Info-board/wiki)
-* [Commands](https://github.com/Ktar5/Info-Board/wiki/Commands-(New))
 
 ### Setup (New, V3+)
 * [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(New))
@@ -10,6 +9,7 @@
   * [Initial Setup](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#initial-setup)
   * [Requirements](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#requirements)
 * [Configuration](https://github.com/Ktar5/Info-Board/wiki/Configuration-(New))
+* [Commands](https://github.com/Ktar5/Info-Board/wiki/Commands-(New))
 * [Placeholders](https://github.com/Ktar5/Info-Board/wiki/Placeholders)
   * [PlaceholderAPI](https://github.com/Ktar5/Info-Board/wiki/Placeholders#placeholderapi)
   * [Custom Variables](https://github.com/Ktar5/Info-Board/wiki/Placeholders#custom-variables)
