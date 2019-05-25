@@ -26,6 +26,8 @@
 
 ### Others
 * [FAQ](https://github.com/Ktar5/Info-board/wiki/FAQ)
+  * [New, V3+](https://github.com/Ktar5/Info-Board/wiki/FAQ#versions-3xx-and-and-higher)
+  * [Old, V2-](https://github.com/Ktar5/Info-Board/wiki/FAQ#versions-1xx-and-2xx)
 * [Locale and Translations](https://github.com/Ktar5/Info-board/wiki/Locale-and-Translations)
 * [PlaceholderAPI](https://github.com/Ktar5/Info-board/wiki/PlaceholderAPI)
 * [Older Versions](https://github.com/Ktar5/Info-Board/wiki/Old-Version)
