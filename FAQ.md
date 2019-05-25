@@ -1,6 +1,14 @@
 # Frequently Asked Questions
 These are some of the questions we get asked quite frequently. We would appreciate it, if you check to see if your question has already been answered here, before asking us directly.
 
+## Versions 3.x.x and and higher
+### The plugin doesn't load..
+Make sure you dependencies are installed:
+* [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+* [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
+
+
+## Versions 1.x.x and 2.x.x
 ### The plugin doesn't load..
 Make sure all the dependencies are installed:
 * [Vault](https://www.spigotmc.org/resources/vault.41918/)
