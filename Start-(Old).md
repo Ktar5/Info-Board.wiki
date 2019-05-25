@@ -1,5 +1,5 @@
 ## Warning
-This page is for all the version that start with a 1.x.x or a 2.x.x. If you are using 3.x.x then visit this page: [Home](url)
+This page is for all the version that start with a 1.x.x or a 2.x.x. If you are using 3.x.x then visit this page: [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(New))
 ## How to start?
 If you have never used a plugin before I suggest you start at the beginning of **Setup** section and work your way down.
 
