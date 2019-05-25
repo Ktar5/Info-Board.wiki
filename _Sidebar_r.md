@@ -9,10 +9,10 @@
   * Initial Setup
   * Requirements
 * [Configuration](url)
-* [Placeholders](url)
-  * PlaceholderAPI
-  * Custom Variables
-  * Animations
+* [Placeholders](https://github.com/Ktar5/Info-Board/wiki/Placeholders)
+  * [PlaceholderAPI](https://github.com/Ktar5/Info-Board/wiki/Placeholders#placeholderapi)
+  * [Custom Variables](https://github.com/Ktar5/Info-Board/wiki/Placeholders#custom-variables)
+  * [Animations](https://github.com/Ktar5/Info-Board/wiki/Placeholders#animations)
 
 ### Setup (Old, V2-)
 * [Installation](https://github.com/Ktar5/Info-board/wiki/Installation)
