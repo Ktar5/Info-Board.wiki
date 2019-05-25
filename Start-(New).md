@@ -6,10 +6,12 @@ I would suggest reading the [setup page](url). After you have read that page I w
 
 ## New users
 If you have never used this plugin (old or new) then this section is for you.
+
 **COMING SOON!**
 
 ## Advanced Users
 If you have used this plugin before and don't need an entire explantion, then this section is for you.
 
 The biggest changes are in the the way the boards are stored, now all the boards are stored in seperate files.
+
 **COMING SOON!**
