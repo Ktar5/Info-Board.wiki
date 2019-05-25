@@ -4,6 +4,7 @@
 * [Commands](https://github.com/Ktar5/Info-Board/wiki/Commands-(New))
 
 ### Setup (New, V3+)
+* [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(New))
 * [Installation](https://github.com/Ktar5/Info-Board/wiki/Installation)
   * [What's new?!](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#whats-new)
   * [Initial Setup](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#initial-setup)
@@ -15,6 +16,7 @@
   * [Animations](https://github.com/Ktar5/Info-Board/wiki/Placeholders#animations)
 
 ### Setup (Old, V2-)
+* [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(Old))
 * [Installation](https://github.com/Ktar5/Info-board/wiki/Installation)
 * [Basics](https://github.com/Ktar5/Info-board/wiki/Basics)
 * [Advanced configuration](https://github.com/Ktar5/Info-board/wiki/Advanced-configuration)
