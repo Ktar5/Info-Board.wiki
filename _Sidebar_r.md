@@ -5,9 +5,9 @@
 
 ### Setup (New, V3+)
 * [Installation](url)
-  * What's new?!
-  * Initial Setup
-  * Requirements
+  * [What's new?!](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#whats-new)
+  * [Initial Setup](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#initial-setup)
+  * [Requirements](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#requirements)
 * [Configuration](url)
 * [Placeholders](https://github.com/Ktar5/Info-Board/wiki/Placeholders)
   * [PlaceholderAPI](https://github.com/Ktar5/Info-Board/wiki/Placeholders#placeholderapi)
