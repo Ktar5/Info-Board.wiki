@@ -15,8 +15,8 @@ To download an expansion mannually do: `/papi ecloud download <expansion name>`i
 
 ## Old placeholders
 The old placeholders with '<' and '>' are no longer in use. they have been replaced by '%'. Also the old placeholders like <player> don't work (in version 2.0.0 or above). For more info on **valid placeholders** look on the top of the page.
- * Example: OLD: `<player>` | NEW: `%player_name%`
- * Example: OLD: `<money>` | NEW: `%vault_eco_blance%`
+ * Example: OLD: `<player>` | NEW: `%player_name%` (don't forget "/papi ecloud download player")
+ * Example: OLD: `<money>` | NEW: `%vault_eco_blance%` (don't forget "/papi ecloud download vault")
 
 
 ## Not Supported?
