@@ -4,7 +4,7 @@
 
 ### Setup (New, V3+)
 * [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(New))
-* [Installation](https://github.com/Ktar5/Info-Board/wiki/Installation)
+* [Installation](https://github.com/Ktar5/Info-Board/wiki/Installation-(New))
   * [What's new?!](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#whats-new)
   * [Initial Setup](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#initial-setup)
   * [Requirements](https://github.com/Ktar5/Info-Board/wiki/Installation-(New)#requirements)
