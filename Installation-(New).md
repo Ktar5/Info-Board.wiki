@@ -1,5 +1,5 @@
 ## What's new?!
-With the Version update to 3 (3.x.x), IBR has made some changes. All the old dependencies are removed except one and a new dependency was added (ProtocolLib).
+With the version update to 3 (3.x.x), IBR has made some changes. All the old dependencies are removed except one and a new dependency was added (ProtocolLib).
 
 ## Initial Setup
 1. Download the InfoBoard-3.X.X (or higher) file that works for your version.
