@@ -4,9 +4,9 @@ Welcome to the InfoBoard Reborn wiki. Here you will find a complete set of docum
 * Spigot download [link](https://bit.ly/InfoBoardReborn_spigot).
 
 ### How to start?
-If you are still using the First/Second version (V1 or V2) then visit this page: [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(Old)).
+If you are still using the First/Second version (V1 or V2) then visit this page: [url](url). 
 
-If you are using the recoded version (V3 and later) then listen closely. Since it's an entire recode, almost everyting is different. I made a page where everything is broken down in peaces: [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(New))
+If you are using the recoded version (V3 and later) then listen closely. Since it's an entire recode, almost everyting is different. I would suggest reading the [setup page](url). After that the [configuration page](url), this will give you all the info about the new board layout. And lastly the [placeholder page](url), that page will help you understand the placeholders, those include: **PlaceholderAPI's, Custom Variables and Animations**.
 
 ### Still have questions?
 If you have any further questions that haven't been answered within this wiki, you can contact us in a number of ways.
