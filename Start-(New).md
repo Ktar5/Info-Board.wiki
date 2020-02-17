@@ -7,7 +7,12 @@ I would suggest reading the [setup page](url). After you have read that page I w
 ## New users
 If you have never used this plugin (old or new) then this section is for you.
 
-**COMING SOON!**
+Welcome! We are glad you chose IBR over all the other choises out there. Since you are completly new, here is a quick rundown.
+
+IBR allows you to customise the Minecraft scoreboard completly (until you reach the limits of Minecraft itself), this allows you to shown extra info that you would normally have to remeber or even use a command to know what it is. For example you can show the ammount of players online, the ammount of money you have, etc...
+
+Some limitations of the Minecraft scoreboard in the newer versions of minecraft (1.12 and above) the maximum lenght of a line is with version 1.8-1.12: 48 characters, with 1.13 and higher: 192 characters.
+
 
 ## Advanced Users
 If you have used this plugin before and don't need an entire explantion, then this section is for you.
