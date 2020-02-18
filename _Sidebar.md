@@ -12,8 +12,9 @@
 * [Commands](https://github.com/Ktar5/Info-Board/wiki/Commands-(New))
 * [Placeholders](https://github.com/Ktar5/Info-Board/wiki/Placeholders)
   * [PlaceholderAPI](https://github.com/Ktar5/Info-Board/wiki/Placeholders#placeholderapi)
-  * [Custom Variables](https://github.com/Ktar5/Info-Board/wiki/Placeholders#custom-variables)
   * [Animations](https://github.com/Ktar5/Info-Board/wiki/Placeholders#animations)
+  * [Custom Variables](https://github.com/Ktar5/Info-Board/wiki/Placeholders#custom-variables)
+
 
 ### Setup (Old, V2-)
 * [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(Old))
