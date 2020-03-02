@@ -1,8 +1,3 @@
-# COMING SOON!
-
-***
-
-
 ## PlaceholderAPI
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) is a plugin that allows you to connect multiple plugins without hooing into every plugin speratly.
 PlaceholderAPI (PAPI) was created by [Clip](https://github.com/extendedclip), he and his team maintain the plugin and a lot of expansion. The way PAPI works is you have the plugin itself and expansions. Each expansion hooks into a different plugin (some expansions require another plugin to work) or even into your server (server, player,... expansion), these expansions give you placeholders to use to get specific data from them (amount of players online, player name,...).
@@ -16,7 +11,8 @@ Here is a list with all the placeholders that PAPI supports (there are a TON): [
 
 ## Animations
 Since PAPI has an expansion that does almost all animations you want, we will be using that instead of making our own animations. 
-Here is the link to the working of [the animations expansion]().
+
+Here is the link to the working of [the animations expansion](url).
 
 
 ## Custom Variables
