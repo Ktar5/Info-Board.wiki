@@ -24,7 +24,7 @@ One of the more-popular forms, this allows you to go past the 40-character limit
 * `space`: The spacing between the end of the text and when it appears again.
 
 You'll have to experiment with the values to see which ones fit best, but this here generally suits your needs:
-* `%animations_scroll?width=17,space=25_&eWelcome &f{player_name}&e to the server!`%
+* `%animations_scroll?width=17,space=25_&eWelcome &f{player_name}&e to the server!%`
 
 ### Healthbar
 Here's a fun one. This will display a player's health (requires the `player` expansion) as a letter, number, or special character (including symbols). Assuming you've set the board to update every few ticks (by default, it's in ticks) to keep up with the player's health.
