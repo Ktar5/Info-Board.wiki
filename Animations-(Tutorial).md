@@ -1,4 +1,3 @@
-# Text Animations (Tutorial)
 Previous versions of InfoBoardReborn (anything below 3.x) allowed you to use animations in the board. After much testing, the new way of handling it was not optimized and had errors with PlaceholderAPI. So, here is a tutorial for using one of PAPI's own animation expansions [Animations](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#animations), based on a plugin by **Niall7459**. Note: custom placeholders set in the InfoBoardReborn `config.yml` file will not work in these animations. The original IBR animations also used in this expansion include `Rainbow`, `Glow`, and `Scroll`.
 
 # Disclaimer
