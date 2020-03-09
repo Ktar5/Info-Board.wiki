@@ -28,7 +28,7 @@ You'll have to experiment with the values to see which ones fit best, but this h
 
 ### Healthbar
 Here's a fun one. This will display a player's health (requires the `player` expansion) as a letter, number, or special character (including symbols). Assuming you've set the board to update every few ticks (by default, it's in ticks) to keep up with the player's health.
-* `%animations_healthbar?symbol=♥_fill=&c_empty=&7_{player_health}%`
+* `%animations_healthbar?symbol=♥,fill=&c,empty=&7_{player_health}%`
 
 **Options**
 * `symbol` = What you want the value to be represented as.
@@ -101,12 +101,14 @@ Your text will appear as it does when you type text in a document.
 * `pause` = Same pause value as that of "**Pulsating Text**".
 
 ### Wave
+**! WARNING !** This placeholder is VERY buggy, and it is suggested you do NOT use it! If players start using this and ask why it is broken (and to please fix), this portion will be removed. This will remain here for people to experiment.
+
 Your text will appear in all colors, going from right-to-left.
-* `%animations_wave?colors="&e,&a,&c"_This text is in a rainbow wave%`
+* `%animations_wave?colors="&e,&a,&c"_This is a rainbow wave%`
 
 **Options**
 * `colors` = What your rainbow colors will be; supports all Minecraft color and formatting values
-  * Note: MUST be placed within quotes `"` else it will not format properly. If all else fails, copy the example
+  * Note 1: MUST be placed within quotes `"` else it will not format properly. If all else fails, copy the example
 
 ### Rainbow
 Similar to "**Wave**", except instead of the text going from right-to-left as a rainbow, the entirety of the text changes colors.
