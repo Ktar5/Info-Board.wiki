@@ -17,4 +17,4 @@ Some limitations of the Minecraft scoreboard in the newer versions of minecraft 
 ## Advanced Users
 If you have used this plugin before and don't need an entire explantion, then this section is for you.
 
-The biggest changes are in the the way the boards are stored, now all the boards are stored in seperate files.
+The biggest changes are in the the way the boards are stored, now all the boards are stored in seperate files. And the animations make sure to check out that section!
