@@ -9,12 +9,6 @@ If you want to download a specific expansion and you know what it's name is, you
 
 Here is a list with all the placeholders that PAPI supports (there are a TON): [link](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders), in this list you will find the name of each expansion, all the placeholders of that expansion and the download command for that expansion.
 
-## Animations
-Since PAPI has an expansion that does almost all animations you want, we will be using that instead of making our own animations. 
-
-Here is the link to the working of [the animations expansion](url).
-
-
 ## Custom Variables
 Custom variables allow you to make premade lines. If you use a line multiple times you can make that a custom variable and use that veriable as the line. That way you don't have to change every line individually, just the variable.
 
