@@ -24,7 +24,7 @@ One of the more-popular forms, this allows you to go past the 40-character limit
 * `space`: The spacing between the end of the text and when it appears again.
 
 You'll have to experiment with the values to see which ones fit best, but this here generally suits your needs:
-* `%animations_scroll?width=17,space=25_&eWelcome &f{player_name}&e to the server!%`
+* `%animations_scroll?width=20,space=25_&eWelcome &f{player_name}&e to the server!%`
 
 ### Healthbar
 Here's a fun one. This will display a player's health (requires the `player` expansion) as a letter, number, or special character (including symbols). Assuming you've set the board to update every few ticks (by default, it's in ticks) to keep up with the player's health.
@@ -93,10 +93,11 @@ A combination of fade-in and fade-out. Again, a simple one.
 
 ### Typewriter
 Your text will appear as it does when you type text in a document.
-* `%animations_typewriter?cursor=_,reverse=true,pause=10_This text is typed%`
+Note: 
+* `%animations_typewriter?cursor=.,reverse=true,pause=10_Typed text%`
 
 **Options**
-* `cursor` = The character you want the cursor to be; in a document, the default is a vertical bar `|` but some text editors let you change it to something such as an underscore `_`.
+* `cursor` = The character you want the cursor to be; in a document, the default is a vertical bar `|`. This CANNOT be an underscore `_` or else it will break the infoboard!
 * `reverse` =  A Boolean value (`true` or `false`). `true` means your text will appear to "delete" itself
 * `pause` = Same pause value as that of "**Pulsating Text**".
 
@@ -118,14 +119,20 @@ Similar to "**Wave**", except instead of the text going from right-to-left as a 
 * None
 
 ***
+
+## 3) Done!
+No, really...that's all! This is a super-simple animations expansion that can be used in a wide range of circumstances.
+Example board files:
+* v3.0.0 and above: [click here](https://pastebin.com/BXHqZF1w)
+* v2.0.0 and below: [click here](https://pastebin.com/DLmDPTd8)
+
+***
 ## Links
-### Animations
+### PAPI Animations Expansion
 * [Placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#animations)
 * Download: `/papi ecloud download Animations`
 
 ### PlaceholderAPI
 * [Spigot Page](https://www.spigotmc.org/resources/placeholderapi.6245/)
-* [Source Code](https://github.com/PlaceholderAPI/PlaceholderAPI)
 * [Wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki)
-* [Website](https://placeholderapi.com)
 * [Placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)
