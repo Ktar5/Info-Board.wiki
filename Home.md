@@ -5,7 +5,7 @@ Welcome to the InfoBoard Reborn wiki. Here you will find a complete set of docum
 
 ## How to Start
 ### Version 1 or 2
-Due to the 3.0 plugin re-code, configurations are different. Please visit [this page](https://github.com/Ktar5/Info-Board/wiki/Start-(Old)) for guidelines these versions. Otherwise, continue reading.
+Due to the 3.0 plugin re-code, configurations are different. Please visit [this page](https://github.com/Ktar5/Info-Board/wiki/Start-(Old)) for guidelines for these versions. Otherwise, continue reading.
 
 ### Version 3 and Up
 Listen closely! The plugin has been re-coded, so almost everything is different - it is highly suggested you read the new [setup](https://github.com/Ktar5/Info-Board/wiki/Start-(New)) and [configuration](https://github.com/Ktar5/Info-Board/wiki/Configuration-(New)) pages, which gives you all of the info regarding the new board layout. And lastly, the [placeholder](https://github.com/Ktar5/Info-Board/wiki/Placeholders) page: it will help you understand placeholders, including those from [PlaceholderAPI](https://github.com/Ktar5/Info-Board/wiki/Placeholders#placeholderapi), Custom Variables in [InfoBoardreborn](https://github.com/Ktar5/Info-Board/wiki/Placeholders#custom-variables), and how to use various [Animations](https://github.com/Ktar5/Info-Board/wiki/Animations-(Tutorial)).
