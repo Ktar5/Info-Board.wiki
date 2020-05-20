@@ -3,7 +3,7 @@
 * [Home](https://github.com/Ktar5/Info-board/wiki)
 
 ### Tutorials
-* [Animations](https://github.com/Ktar5/Info-Board/wiki/Animations-(Tutorial))
+* [Animations (V2 - V3)](https://github.com/Ktar5/Info-Board/wiki/Animations-(Tutorial))
 
 ### Setup (v3.x +)
 * [Start](https://github.com/Ktar5/Info-Board/wiki/Start-(New))
