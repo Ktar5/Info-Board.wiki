@@ -10,7 +10,13 @@ If you are using the recoded version (V3 and later) then listen closely. Since i
 
 ### Still have questions?
 If you have any further questions that haven't been answered within this wiki, you can contact us in a number of ways.
+The reviews section of the plugin (be it Spigot or Bukkit) is NOT desired, as this only allows the plugin author to respond to messages; use the Discussion tabs instead, as anyone can help there!
+* InfoBoardReborn Resource Discussion tab on [Spigot](https://www.spigotmc.org/threads/infoboardreborn.258383/)
+  * preferred, as this allows anyone to give help, not just creator **pixar02**
+* InfoBoardReborn Comments section on [Bukkit](https://dev.bukkit.org/projects/ib-reborn)
+  * **Do at own risk (can be a long reply time)**
 * pixar02 on [SpigotMC](https://www.spigotmc.org/members/pixar02.143087/)
 * pixar007 on [Bukkit.org](https://dev.bukkit.org/members/pixar007)
-* **Do at own risk (long replytime):** Ktar5 on [Bukkit.org](https://dev.bukkit.org/members/ktar5) 
+* Ktar5 on [Bukkit.org](https://dev.bukkit.org/members/ktar5)
+  * **Do at own risk (long reply time)**
 * Submit an issue [here on GitHub](https://github.com/Ktar5/Info-Board/issues) (probably best if you're reporting a bug)
