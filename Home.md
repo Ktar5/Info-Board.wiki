@@ -4,9 +4,9 @@ Welcome to the InfoBoard Reborn wiki. Here you will find a complete set of docum
 * Spigot download [link](https://bit.ly/InfoBoardReborn_spigot).
 
 ### How to start?
-If you are still using the First/Second version (V1 or V2) then visit this page: [url](url). 
+If you are still using the first/second version (V1 or V2), please visit [this page](https://github.com/Ktar5/Info-Board/wiki/Start-(Old)) as the plugin configurations are much different than V3 and later.
 
-If you are using the recoded version (V3 and later) then listen closely. Since it's an entire recode, almost everyting is different. I would suggest reading the [setup page](url). After that the [configuration page](url), this will give you all the info about the new board layout. And lastly the [placeholder page](url), that page will help you understand the placeholders, those include: **PlaceholderAPI's, Custom Variables and Animations**.
+If you are using the re-coded versions (V3 and later) then listen closely. Since it's an entire re-code, almost everything is different - it is highly suggested you read the new [setup](https://github.com/Ktar5/Info-Board/wiki/Start-(New)) and [configuration](https://github.com/Ktar5/Info-Board/wiki/Configuration-(New)) pages, which gives you all of the info regarding the new board layout. And lastly, the [placeholder](https://github.com/Ktar5/Info-Board/wiki/Placeholders) page: it will help you understand placeholders, including those from [PlaceholderAPI](https://github.com/Ktar5/Info-Board/wiki/Placeholders#placeholderapi), Custom Variables in [InfoBoardreborn](https://github.com/Ktar5/Info-Board/wiki/Placeholders#custom-variables), and how to use various [Animations](https://github.com/Ktar5/Info-Board/wiki/Animations-(Tutorial)).
 
 ### Still have questions?
 If you have any further questions that haven't been answered within this wiki, you can contact us in a number of ways.
