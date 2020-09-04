@@ -1,10 +1,7 @@
-### COMING SOON!
-
-***
 This page explains everything about all the commands. This includes the permissions they require and what they do.
 
 ## List of commands:
-1. [/ibr `toggle`]()
+1. [/ibr `toggle`](https://github.com/Ktar5/Info-Board/wiki/Commands-(New)#ibr-toggle)
 2. [/ibr `board`]()
 3. [/ibr `ladder`]()
 4. [/ibr `view <boardname> [playername]`]()
@@ -41,7 +38,7 @@ Gives you more info on your current ladder. A list of the boards that are in it,
 **Permission node:** ibr.view
 
 **Arguments:**
-   * `<boardname>` - 
+   * `<boardname>` - The name of the board you want to see/shown
    * `[playername]` - The player that should see the board
 
 If you want to see a specific board that you have permission for or if you want to show someone else a one of your boards (The sender will need to have the permission of that board!)
